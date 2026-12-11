@@ -1,0 +1,22 @@
+backend/.env
+backend/*.db
+backend/*.db-*
+.venv/
+backend/.venv/
+__pycache__/
+.pytest_cache/
+frontend/node_modules/
+logs/
+backend/certs/
+backend/media/
+backend/logs/
+.venv-build/
+build/
+dist-installer/
+collabiq.lock
+
+# any local secrets / env files (keep the example only)
+.env*
+!.env.example
+backend/.env*
+!backend/.env.example
